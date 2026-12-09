@@ -1,0 +1,11 @@
+# Archivos generados por Visual Studio, MSBuild y NuGet
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+
+[Bb]in/
+[Oo]bj/
+.vs/
